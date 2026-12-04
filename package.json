@@ -1,0 +1,54 @@
+{
+  "name": "obsidiana",
+  "displayName": "Obsidiana",
+  "description": "A dark VS Code color theme with a near-black background and electric violet and cyan accents. Fork of Obsidiana Shine by Timoideas.",
+  "version": "0.1.0",
+  "publisher": "AlbertoVelandia",
+  "author": {
+    "name": "Alberto Velandia"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/betovelandia/vscode-obsidiana-theme.git"
+  },
+  "keywords": [
+    "theme",
+    "dark theme",
+    "obsidian",
+    "violet",
+    "purple",
+    "cyan",
+    "black",
+    "color theme"
+  ],
+  "galleryBanner": {
+    "color": "#030303",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Obsidiana",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Obsidiana-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "check": "tsx scripts/check.ts",
+    "typecheck": "tsc -p scripts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,13 @@
+.vscode/**
+.vscode-test/**
+.gitignore
+.gitattributes
+.venv/**
+scripts/**
+.github/**
+package-lock.json
+node_modules/**
+RELEASING.md
+CLAUDE.md
+tsconfig.json
+*.vsix
