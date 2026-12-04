@@ -191,6 +191,23 @@
 		"terminal.ansiBrightCyan": "#8FFAFF",
 		"terminal.ansiBrightWhite": "#FFFFFF",
 	},
+	"semanticHighlighting": true,
+	"semanticTokenColors": {
+		"property": "#cdb8ff",
+		"parameter": {
+			"foreground": "#FF6B9D",
+			"fontStyle": "italic"
+		},
+		"enumMember": "#0DF0FF",
+		"class": "#ffc400",
+		"enum": "#ffc400",
+		"interface": "#ffc400",
+		"type": "#ffc400",
+		"typeParameter": "#ffc400",
+		"namespace": "#ffc400",
+		"type.defaultLibrary": "#B2CCD6",
+		"class.defaultLibrary": "#B2CCD6"
+	},
 	"tokenColors": [
 		{
 			"scope": [
