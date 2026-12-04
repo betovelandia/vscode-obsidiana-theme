@@ -2,6 +2,15 @@
 
 All notable changes to the "obsidiana" extension are documented in this file.
 
+## [0.1.1] - 2026-12-04
+
+- Brighter editor and sidebar foreground (`#cdb8ff`), line numbers and icons.
+- Dimmer punctuation and lighter, higher-contrast comments.
+- Single-quoted strings now match other strings (no bold cyan).
+- Function parameters are coral-pink italic.
+- Semantic highlighting: properties, types, enum members and namespaces.
+- Stronger fade for unused code.
+
 ## [0.1.0] - 2026-12-04
 
 - First release under AlbertoVelandia, forked from Obsidiana Shine by Timoideas.
