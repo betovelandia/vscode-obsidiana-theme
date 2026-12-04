@@ -61,3 +61,19 @@ not from the package. Pushing a new `screenshot.png` to `main` updates the page 
 - Do not push tags or commits to `origin` without the owner asking.
 - Only bump the version when the owner asks for a release; ordinary commits do not bump it.
 - Keep commits to one concern each. Git author email is `albertovelandia@me.com` (set globally).
+
+## Syncing with upstream
+
+Obsidiana is a fork of `themes/Obsidiana_Shine.json` from
+[FernandoTimo/vsCode-Themes_Bunker](https://github.com/FernandoTimo/vsCode-Themes_Bunker) (MIT).
+The `upstream` remote is set up with pushing disabled.
+
+```
+git fetch upstream
+git log HEAD..upstream/main -- themes/Obsidiana_Shine.json   # anything new?
+git diff HEAD:themes/Obsidiana-color-theme.json upstream/main:themes/Obsidiana_Shine.json
+```
+
+The histories are unrelated and this theme has diverged (translucent overlays, extra terminal
+colors, list contrast), so do not merge. Port wanted changes by hand, then run
+`npm run check`. Keep the credit in README.md and the copyright lines in LICENSE.
