@@ -320,12 +320,20 @@
 				"support.constant",
 				"constant.character",
 				"constant.escape",
-				"variable.parameter",
 				"keyword.other.unit",
 				"keyword.other"
 			],
 			"settings": {
 				"foreground": "#0DF0FF"
+			}
+		},
+		{
+			"scope": [
+				"variable.parameter"
+			],
+			"settings": {
+				"foreground": "#FF6B9D",
+				"fontStyle": "italic"
 			}
 		},
 		{
