@@ -198,7 +198,7 @@
 				"punctuation.definition.comment"
 			],
 			"settings": {
-				"foreground": "#546E7A",
+				"foreground": "#7f7aa8",
 				"fontStyle": "italic"
 			}
 		},
@@ -242,7 +242,6 @@
 			"scope": [
 				"keyword.control",
 				"constant.other.color",
-				"punctuation",
 				"meta.tag",
 				"punctuation.definition.tag",
 				"punctuation.separator.inheritance.php",
@@ -252,6 +251,22 @@
 				"punctuation.section.embedded",
 				"keyword.other.template",
 				"keyword.other.substitution"
+			],
+			"settings": {
+				"foreground": "#00FF80"
+			}
+		},
+		{
+			"scope": [
+				"punctuation"
+			],
+			"settings": {
+				"foreground": "#7a6f9c"
+			}
+		},
+		{
+			"scope": [
+				"punctuation.definition.string"
 			],
 			"settings": {
 				"foreground": "#00FF80"
@@ -456,15 +471,6 @@
 			],
 			"settings": {
 				"foreground": "#C792EA"
-			}
-		},
-		{
-			"scope": [
-				"string.quoted.single"
-			],
-			"settings": {
-				"fontStyle": "italic bold",
-				"foreground": "#0DF0FF"
 			}
 		},
 		{
